@@ -24,6 +24,10 @@ The commands below are installed into the environment (`[project.scripts]` in `p
 
 The robot models, the original controllers and the reference motions are not stored here (sources and licenses: [THIRD_PARTY.md](THIRD_PARTY.md)).
 
+Training data includes Motion Data by [Bones Studio](https://bones.studio/).
+The reference motions that ProtoMotions tracks in training, in the evaluation and in the video are three get-up clips of the [BONES-SEED](https://huggingface.co/datasets/bones-studio/seed) dataset.
+Use of the underlying dataset is subject to the [BONES Motion Capture Dataset License Agreement](https://bones.studio/info/seed-license).
+
 ```bash
 export HF_TOKEN=...               # a Hugging Face account that accepted the BONES-SEED license
 uv run elastra-download-assets
